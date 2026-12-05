@@ -1,5 +1,23 @@
 # Changelog
 
+## [6.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v5.3.0...v6.0.0) (2026-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#320](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/320)) ([4ed4a31](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/4ed4a319c04d3d97db2bc9042b0bca983d934abd)), closes [#319](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/319)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([#322](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/322)) ([ab6057b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/ab6057bc999decb3a76544235d3102640345fb7e))
+* **deps:** update dependency globals to v17.15.0 ([#324](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/324)) ([0071fe7](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/0071fe7be49fc4790e6ed99528ac4cb8eb99393a))
+* **deps:** update dependency playwright to v1.65.2 ([#323](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/323)) ([7879a3b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/7879a3b6ed804b252584c5b732d69a293fe404e1))
+
 ## [5.3.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v5.2.0...v5.3.0) (2026-12-02)
 
 
