@@ -1,3 +1,2 @@
 Bundle-Activator: ch.sbb.polarion.extension.json.editor.ExtensionBundleActivator
 Bundle-Name: JSON Editor Extension for Polarion ALM
-Export-Package: ch.sbb.polarion.extension.json.editor
