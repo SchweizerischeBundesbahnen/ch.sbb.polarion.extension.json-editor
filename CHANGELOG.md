@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v6.0.0...v6.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#333](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/333)) ([21b39b9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/21b39b99615db3a1cb3e3d4e788e2b17d0eb42d0))
+* update generic to 17.0.4 ([#331](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/331)) ([2ce9e9d](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/2ce9e9d1ea50cb9c1fd1221a84c30c0f3a2d50ab))
+
 ## [6.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v5.3.0...v6.0.0) (2026-12-07)
 
 
