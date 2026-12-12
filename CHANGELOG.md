@@ -1,5 +1,14 @@
 # Changelog
 
+## [6.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v6.0.1...v6.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#336](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/336)) ([e55b989](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/e55b989a39763845ef64fe619dbf8573c906835b))
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#338](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/338)) ([5f1952a](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/5f1952a44417a5b52021e990723544157c4ba6b2))
+* **deps:** update dependency vite to v8.4.2 ([#335](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/335)) ([9169a49](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/9169a4966b9deed9a0c4ed806107b78e2782d0a7))
+
 ## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v6.0.0...v6.0.1) (2026-12-11)
 
 
