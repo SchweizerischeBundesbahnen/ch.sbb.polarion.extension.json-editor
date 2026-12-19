@@ -1,5 +1,24 @@
 # Changelog
 
+## [6.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v6.0.1...v6.0.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#336](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/336)) ([e55b989](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/e55b989a39763845ef64fe619dbf8573c906835b))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.2 ([#339](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/339)) ([4c911cb](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/4c911cb42876baa50a09c816357f59310c2e6790))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v7 ([#344](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/344)) ([90eac97](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/90eac9719a8fb0b449b11790a6f0764edd7231f3))
+* **deps:** update dependency @types/node to v26.6.12 ([#340](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/340)) ([ea6fa07](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/ea6fa077cf31fff8faf799d4f62acab43a24d4a3))
+* **deps:** update dependency @types/react to v19.3.4 ([#347](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/347)) ([d0d2057](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/d0d20578b6e74d50878a0d57db69846925794ec1))
+* **deps:** update dependency eslint to v10.17.0 ([#343](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/343)) ([1cce1fd](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/1cce1fdd448cba2e26d20544014e2556901a90ea))
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#338](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/338)) ([5f1952a](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/5f1952a44417a5b52021e990723544157c4ba6b2))
+* **deps:** update dependency playwright to v1.66.0 ([#341](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/341)) ([03d9959](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/03d995910066f9915807925f02cd7229d16179fd))
+* **deps:** update dependency prettier to v3.10.3 ([#345](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/345)) ([efeee02](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/efeee024624632e31885a00202eb741cd38d1679))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([#348](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/348)) ([9320572](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/932057218bede3fe141cc1a3149d3226cef4ec10))
+* **deps:** update dependency vite to v8.4.2 ([#335](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/335)) ([9169a49](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/9169a4966b9deed9a0c4ed806107b78e2782d0a7))
+* **deps:** update dependency vite to v8.4.3 ([#346](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/346)) ([0b9bb07](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/0b9bb07b9c3db474a00d9903d2842e47ea7949f6))
+* **deps:** update dependency vite to v8.4.4 ([#349](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/issues/349)) ([a85f835](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/commit/a85f835076c921cfd39b0c195aed6bb42c27b963))
+
 ## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.json-editor/compare/v6.0.0...v6.0.1) (2026-12-11)
 
 
